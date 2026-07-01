@@ -17,7 +17,7 @@ const app = express();
 const port = process.env.PORT || 8000;
 app.use(
     cors({
-        origin: "http://localhost:5173", // your Vite frontend URL
+        origin: process.env.FRONTEND_URL, // your Vite frontend URL
         credentials: true, // allow cookies/auth headers if needed
     })
 );
